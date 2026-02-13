@@ -1,0 +1,49 @@
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg,#ffccd5,#ffc8dd);
+  overflow:hidden;
+}
+
+.popup {
+  position:absolute;
+  background: rgba(255,255,255,0.95);
+  padding:30px 40px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,0.3);
+  display:none;
+  max-width:90%;
+  animation: fadeIn 0.8s ease;
+}
+
+.show { display:block; }
+
+button {
+  padding:10px 25px;
+  margin:10px;
+  border:none;
+  border-radius:10px;
+  background:#d6336c;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+button:hover { transform:scale(1.1); }
+
+#poemText { font-size:18px; line-height:1.6; }
+#cursor { display:inline; font-weight:bold; color:#d6336c; }
+
+.heart {
+  position:absolute;
+  font-size:25px;
+  animation: floatUp 5s linear infinite;
+}
+
+@keyframes fadeIn { from {opacity:0; transform:scale(0.9);} to {opacity:1; transform:scale(1);} }
+@keyframes floatUp { from {transform:translateY(0);} to {transform:translateY(-100vh);} }

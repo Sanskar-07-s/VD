@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine's Day 💌</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- First Popup -->
+<div class="popup show" id="popup1">
+  <h1>🌹 Happy Valentine’s Day! 🌹</h1>
+  <p>I made something special for you 🥰💖</p>
+  <button onclick="startPoem()">Open 💌</button>
+</div>
+
+<!-- Poem Box -->
+<div class="popup" id="poemBox">
+  <p id="poemText"></p>
+  <div id="cursor">|</div>
+  <button id="yesBtn" onclick="finalYes()" style="display:none;">Yes 🥰</button>
+  <button id="noBtn" onclick="finalNo()" style="display:none;">No 😔</button>
+</div>
+
+<!-- Heart/Confetti Reveal -->
+<div class="popup" id="heartBox">
+  <h2>💖 You make my world so special! 💖</h2>
+  <h2>💖I Love You 💖</h2>
+  <p>Click the hearts on the pictures to see a surprise 💌</p>
+  <img id="valentineCartoon" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGOSr3sLlAf8ytDj8ZhZauDpVJqhN9DFM9Wg&s" alt="Cartoon giving heart" style="width:250px; display:none; margin-top:10px;">
+  <div id="giftMsg" style="display:none; margin-top:15px; font-size:18px; color:#d6336c;">💌 I love you forever 💖</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
